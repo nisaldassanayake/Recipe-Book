@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>Recipe Details</title>
+        <link rel="stylesheet" href="recipe.css">
+        <script type="module" src="recipe.js"></script>
+    </head>
+    <body id="recipeCard">
+        <div class="cookbook-spread">
+            <div class="spread-image">
+                <img id="display-image" src="" alt="Recipe Image">
+            </div>
+
+            <div class="spread-content">
+    
+                <div class="recipe-meta">
+                    <p id="display-prep">Prep Time: --</p>
+                    <p id="display-cook">Cook Time: --</p>
+                    <p id="display-serves">Serves: --</p>
+                </div>
+                <h2 id="display-title" class="spread-title">Loading Recipe...</h2>
+    
+                <div class="ingredients-section">
+                    <h3 class="section-subtitle">INGREDIENTS</h3>
+                    <hr>
+                    <ul id="display-ingredients" class="ingredients-list"></ul>
+                    <hr>
+                </div>
+                <ol id="display-instructions" class="instructions-list"></ol>
+
+            </div>
+        </div>
+    </body>
+</html>
